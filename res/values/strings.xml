@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">时光记录器</string>
+    <string name="birthday_prompt">请选择您的出生日期：</string>
+    <string name="save_birthday">保存出生日期</string>
+    <string name="age_display">年龄：--岁--月--天</string>
+    <string name="life_time_display">已生活：--天--小时--分钟--秒</string>
+    <string name="today_progress">今日已流逝：0%</string>
+</resources>
